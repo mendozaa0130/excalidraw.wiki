@@ -6,3 +6,4 @@ multiple formats.
 ## Diagrams and models
 
 - [Domain Model](Domain-Model)
+- [Build Demo and Applied Analysis](Build-Demo-and-Applied-Analysis) — Assignment 2 submission
