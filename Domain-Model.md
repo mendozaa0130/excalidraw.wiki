@@ -9,8 +9,6 @@ belong to a class diagram, a different artifact used later in design.
 
 > Revised in [SSDs and Operation Contracts](SSDs-and-Operation-Contracts) (Part 1: Tighten the Domain Model), which walked the noun phrases of the three fully-dressed use cases and added the **Export** class plus the `Element.size` and `CollaborationSession.encryptionKey` attributes below.
 
-![Excalidraw domain model](https://raw.githubusercontent.com/mendozaa0130/excalidraw/master/docs/domain-model.png)
-
 ## Classes
 
 | Class | What it represents |
