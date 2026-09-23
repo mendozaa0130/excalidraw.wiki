@@ -7,6 +7,8 @@ concepts a user or product owner would recognize, the associations between them
 deliberately has **no methods, no visibility markers, and no types**, since those
 belong to a class diagram, a different artifact used later in design.
 
+> Revised in [SSDs and Operation Contracts](SSDs-and-Operation-Contracts) (Part 1: Tighten the Domain Model), which walked the noun phrases of the three fully-dressed use cases and added the **Export** class plus the `Element.size` and `CollaborationSession.encryptionKey` attributes below.
+
 ![Excalidraw domain model](https://raw.githubusercontent.com/mendozaa0130/excalidraw/master/docs/domain-model.png)
 
 ## Classes
@@ -20,6 +22,7 @@ belong to a class diagram, a different artifact used later in design.
 | **Collaborator** | A person viewing or editing a drawing, live or asynchronously. |
 | **CollaborationSession** | A live real-time session that lets multiple collaborators edit the same drawing together. |
 | **Library** | A saved collection of reusable element templates a user can drop into any drawing. |
+| **Export** | A PNG or SVG file produced from a drawing, with the options (format, scale, padding, background) it was produced with. |
 
 ## Associations
 
@@ -30,6 +33,8 @@ belong to a class diagram, a different artifact used later in design.
 - **Element** *(0..\* members)* belongs to *(0..1 group)* **Group**
 - **Element** *(0..\* placedElements)* is organized within *(0..1 frame)* **Frame**
 - **Library** *(0..\* libraries)* supplies templates to *(0..\* drawings)* **Drawing**
+- **Drawing** *(1 source)* produces *(0..\* exports)* **Export**
+- **Collaborator** *(1 requestedBy)* requests *(0..\* requestedExports)* **Export**
 
 ## Source
 
@@ -48,6 +53,7 @@ classDiagram
     class Element {
         category
         position
+        size
         rotation
         opacity
     }
@@ -63,11 +69,19 @@ classDiagram
     }
     class CollaborationSession {
         roomCode
+        encryptionKey
         startedOn
     }
     class Library {
         title
         source
+    }
+    class Export {
+        format
+        scale
+        padding
+        includesBackground
+        createdOn
     }
 
     Drawing "1 owner" --> "0..* elements" Element : contains
@@ -77,6 +91,8 @@ classDiagram
     Element "0..* members" --> "0..1 group" Group : belongs to
     Element "0..* placedElements" --> "0..1 frame" Frame : organized within
     Library "0..* libraries" --> "0..* drawings" Drawing : supplies templates to
+    Drawing "1 source" --> "0..* exports" Export : produces
+    Collaborator "1 requestedBy" --> "0..* requestedExports" Export : requests
 ```
 
 ## Part 4: The Representational Gap

@@ -6,4 +6,6 @@ multiple formats.
 ## Diagrams and models
 
 - [Domain Model](Domain-Model)
+- [Requirements and Use Cases](Requirements-and-Use-Cases)
+- [SSDs and Operation Contracts](SSDs-and-Operation-Contracts) — Assignment A2b submission
 - [Build Demo and Applied Analysis](Build-Demo-and-Applied-Analysis) — Assignment 2 submission
