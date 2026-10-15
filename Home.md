@@ -10,3 +10,4 @@ multiple formats.
 - [SSDs and Operation Contracts](SSDs-and-Operation-Contracts) — Assignment A2b submission
 - [Build Demo and Applied Analysis](Build-Demo-and-Applied-Analysis) — Assignment 2 submission
 - [Logical Architecture](Logical-Architecture) — Assignment A3 submission
+- [Design Patterns](Design-Patterns) — Assignment A8 submission
