@@ -11,3 +11,4 @@ multiple formats.
 - [Build Demo and Applied Analysis](Build-Demo-and-Applied-Analysis) — Assignment 2 submission
 - [Logical Architecture](Logical-Architecture) — Assignment A3 submission
 - [Design Patterns](Design-Patterns) — Assignment A8 submission
+- [Misuse Cases](Misuse-Cases) — misuse case diagram
