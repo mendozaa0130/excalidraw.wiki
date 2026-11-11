@@ -12,3 +12,4 @@ multiple formats.
 - [Logical Architecture](Logical-Architecture) — Assignment A3 submission
 - [Design Patterns](Design-Patterns) — Assignment A8 submission
 - [Security Analysis](Security-Analysis) — Assignment A5 submission
+- [A7: Automated Testing](A7:-Automated-Testing) — Assignment A7 submission
