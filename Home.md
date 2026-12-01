@@ -14,3 +14,4 @@ multiple formats.
 - [Security Analysis](Security-Analysis) — Assignment A5 submission
 - [A7: Automated Testing](A7:-Automated-Testing) — Assignment A7 submission
 - [Final Project: Code Complete](Final-Project:-Code-Complete) — Final project submission (partial eraser)
+- [Resume Evidence](Resume-Evidence) — The artifact behind each course-related resume claim
